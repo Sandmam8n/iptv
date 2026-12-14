@@ -900,212 +900,6 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_U_4/variant.m3u8
 #EXTVLCOPT:http-user-agent=WINK/1.31.1 (AndroidTV/9) HlsWinkPlayer
 http://zabava-htlive.cdn.ngenix.net/hls/CH_U_7/variant.m3u8
 
-#EXTINF:-1 group-title="🔞 Взрослые",Rough
-http://cdn.adultiptv.net/rough.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Blonde
-http://cdn.adultiptv.net/blonde.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Anal
-http://cdn.adultiptv.net/anal.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Live Cams
-http://cdn.adultiptv.net/livecams.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Russian
-http://cdn.adultiptv.net/russian.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Threesome
-http://cdn.adultiptv.net/threesome.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Hardcore
-http://cdn.adultiptv.net/hardcore.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Teen
-http://cdn.adultiptv.net/teen.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Blowjob
-http://cdn.adultiptv.net/blowjob.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",POV
-http://cdn.adultiptv.net/pov.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Latina
-http://cdn.adultiptv.net/latina.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Interracial
-http://cdn.adultiptv.net/interracial.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Big Ass
-http://cdn.adultiptv.net/bigass.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Fetish
-http://cdn.adultiptv.net/fetish.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Big Tits
-http://live.redtraffic.xyz/bigtits.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Big Dick
-http://cdn.adultiptv.net/bigdick.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Gay
-http://cdn.adultiptv.net/gay.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Bigass HD
-http://live.redtraffic.xyz/bigass.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Cuckold HD
-http://live.redtraffic.xyz/cuckold.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Fetish HD
-http://live.redtraffic.xyz/fetish.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Hard Core
-http://live.redtraffic.xyz/hardcore.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Interracial HD
-http://live.redtraffic.xyz/interracial.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Latina HD 720
-http://live.redtraffic.xyz/latina.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Lesbian HD
-http://live.redtraffic.xyz/lesbian.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Milf HD
-http://live.redtraffic.xyz/milf.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",Pornstar HD
-http://live.redtraffic.xyz/pornstar.m3u8
-#EXTINF:-1 group-title="🔞 Взрослые",POV HD 720
-http://live.redtraffic.xyz/pov.m3u8
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-#EXTINF:-1 radio="true" group-title="📻 Радио",1 [RU]
-http://cdn.radio1.news:1935/rtvp/live/playlist.m3u8
-#EXTINF:-1 radio="true" group-title="📻 Радио",Kids FM
-https://cqw2lystveu.a.trbcdn.net/livemaster/7ak8t_live-hv25n82a0l8.smil/playlist.m3u8
-#EXTINF:-1 radio="true" group-title="📻 Радио",Говорит Москва (Веб-камера)
-https://video.govoritmoskva.ru/rufm/tracks-v1a1/mono.m3u8
-#EXTINF:-1 radio="true" group-title="📻 Радио",Крым (Веб-камера)
-https://cdn.1tvcrimea.ru/radio.m3u8
-#EXTINF:-1 radio="true" group-title="📻 Радио",Макс FM [Сочи] (Веб-камера)
-http://serv30.vintera.tv:8081/sochi/maks_fm/playlist.m3u8
-#EXTINF:-1 radio="true" group-title="📻 Радио",Мир [BY]
-https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8
-#EXTINF:-1 radio="true" group-title="📻 Радио",Спутник (Веб-камера)
-https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
-#EXTINF:-1 radio="true" group-title="📻 Радио",Хит (Орск)
-http://hithd.camsh.orsk.ru/hls/hithd.m3u8
-#EXTINF:-1 radio="true" group-title="📻 Радио",Центр FM [BY]
-https://stream1.dc.beltelecom.by/centrfm/livestream/playlist.m3u8
-#EXTINF:-1 radio="true" group-title="📻 Радио",Шансон ТВ
-http://chanson-video.hostingradio.ru:8080/hls/chansonabr/live_hiq/index.m3u8
 #EXTINF:-1 radio="true" group-title="METAL" tvg-logo="https://i.postimg.cc/SxYJ1hKh/c300.jpg",NEOCLASSICAL METAL
 http://79.111.119.111:8000/neoclassicalmetal
 #EXTINF:-1 radio="true" group-title="METAL" tvg-logo="https://i.postimg.cc/SxYJ1hKh/c300.jpg",PAGAN METAL
@@ -5368,3 +5162,58 @@ https://online.melodiafm.ua/MelodiaFM_Romantic_HD
 http://62.80.190.246:8000/PRK128
 #EXTINF:-1 radio="true" group-title="Украина" tvg-logo="https://i.postimg.cc/WzLh40Th/image.png",NRJ (Европа Плюс)
 http://cast.nrj.in.ua/nrj
+
+#EXTINF:-1 group-title="🔞 Взрослые",Rough
+http://cdn.adultiptv.net/rough.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Blonde
+http://cdn.adultiptv.net/blonde.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Anal
+http://cdn.adultiptv.net/anal.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Live Cams
+http://cdn.adultiptv.net/livecams.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Russian
+http://cdn.adultiptv.net/russian.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Threesome
+http://cdn.adultiptv.net/threesome.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Hardcore
+http://cdn.adultiptv.net/hardcore.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Teen
+http://cdn.adultiptv.net/teen.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Blowjob
+http://cdn.adultiptv.net/blowjob.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",POV
+http://cdn.adultiptv.net/pov.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Latina
+http://cdn.adultiptv.net/latina.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Interracial
+http://cdn.adultiptv.net/interracial.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Big Ass
+http://cdn.adultiptv.net/bigass.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Fetish
+http://cdn.adultiptv.net/fetish.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Big Tits
+http://live.redtraffic.xyz/bigtits.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Big Dick
+http://cdn.adultiptv.net/bigdick.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Gay
+http://cdn.adultiptv.net/gay.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Bigass HD
+http://live.redtraffic.xyz/bigass.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Cuckold HD
+http://live.redtraffic.xyz/cuckold.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Fetish HD
+http://live.redtraffic.xyz/fetish.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Hard Core
+http://live.redtraffic.xyz/hardcore.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Interracial HD
+http://live.redtraffic.xyz/interracial.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Latina HD 720
+http://live.redtraffic.xyz/latina.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Lesbian HD
+http://live.redtraffic.xyz/lesbian.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Milf HD
+http://live.redtraffic.xyz/milf.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",Pornstar HD
+http://live.redtraffic.xyz/pornstar.m3u8
+#EXTINF:-1 group-title="🔞 Взрослые",POV HD 720
+http://live.redtraffic.xyz/pov.m3u8
