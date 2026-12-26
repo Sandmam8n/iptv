@@ -59,8 +59,6 @@ http://31.148.48.15:80/KVN_TV/index.m3u8?token=test
 http://84.38.180.145:8080/tvoetv/index.m3u8
 #EXTINF:-1 group-title="📺 Эфирные",Дождь
 http://127.0.0.1:6878/ace/getstream?id=4b91bbf01a5574583e7e4af5b258de3e454d83e4&.mp4
-#EXTINF:-1 group-title="📺 Эфирные",РБК
-http://92.50.128.180/utv/1358/index.m3u8
 #EXTINF:-1 group-title="📺 Эфирные",Мир 24
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 #EXTINF:-1 catchup="append" tvg-logo="https://getsiptv.ru/img/ch_icons/rossiya_24.png" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="📺 Эфирные",Россия 24
@@ -68,36 +66,13 @@ http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24/variant.m3u8
 #EXTINF:-1 group-title="📺 Эфирные",Союз
 http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
-#EXTINF:-1 tvg-logo="http://profi-rus.narod.ru/iptv/logo/2s.png" tvg-name="Спас ТВ" group-title="📺 Эфирные",Спас
-http://spas.mediacdn.ru/cdn/spas/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="http://profi-rus.narod.ru/iptv/logo/3r.png" tvg-name="Радость_Моя" group-title="📺 Эфирные",Радость Моя
 http://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
 
-#EXTINF:0 tvg-rec="7",Матч! HD
-#EXTGRP:⚽ Спортивные
-http://25b1e908.akadatel.com/iptv/2C5SYDAMZTLNLK/212/index.m3u8
-#EXTINF:0 tvg-rec="7",Матч! Премьер HD
-#EXTGRP:⚽ Спортивные
-http://25b1e908.akadatel.com/iptv/2C5SYDAMZTLNLK/220/index.m3u8
-#EXTINF:0 tvg-rec="7",Матч! Футбол 1 HD
-#EXTGRP:⚽ Спортивные
-http://25b1e908.akadatel.com/iptv/2C5SYDAMZTLNLK/222/index.m3u8
-#EXTINF:0 tvg-rec="7",Матч! Футбол 2 HD
-#EXTGRP:⚽ Спортивные
-http://25b1e908.akadatel.com/iptv/2C5SYDAMZTLNLK/211/index.m3u8
-#EXTINF:0 tvg-rec="7",Матч! Футбол 3 HD
-#EXTGRP:⚽ Спортивные
-http://25b1e908.akadatel.com/iptv/2C5SYDAMZTLNLK/206/index.m3u8
-#EXTINF:0 tvg-rec="0",Окко Прайм Спорт HD
-#EXTGRP:⚽ Спортивные
-http://25b1e908.akadatel.com/iptv/2C5SYDAMZTLNLK/20135/index.m3u8
-#EXTINF:0 tvg-rec="0",Окко Спорт HD
-#EXTGRP:⚽ Спортивные
-http://25b1e908.akadatel.com/iptv/2C5SYDAMZTLNLK/20138/index.m3u8
-#EXTINF:-1 group-title="⚽ Спортивные",Матч! Премьер HD
-http://127.0.0.1:6878/ace/getstream?id=4b7c5f21b435d79c823e47572655a9c157a3ba12&.mp4
 #EXTINF:-1 group-title="⚽ Спортивные",Матч! HD
 http://127.0.0.1:6878/ace/getstream?id=a203f6b935a8ad8659c4c76c1d9c13afa6368ef2&.mp4
+#EXTINF:-1 group-title="⚽ Спортивные",Матч! Премьер HD
+http://127.0.0.1:6878/ace/getstream?id=4b7c5f21b435d79c823e47572655a9c157a3ba12&.mp4
 #EXTINF:-1 group-title="⚽ Спортивные",Матч! Футбол 1 HD
 http://127.0.0.1:6878/ace/getstream?id=b28db77c5084da7993395d77df96c30bb134f0a9&.mp4
 #EXTINF:-1 group-title="⚽ Спортивные",Матч! Футбол 2 HD
