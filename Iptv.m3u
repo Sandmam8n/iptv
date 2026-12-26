@@ -1,4 +1,77 @@
 #EXTM3U url-tvg="https://iptvx.one/EPG"
+#EXTINF:-1 group-title="📺 Эфирные",Первый канал HD
+https://flussonic.mkpnet.ru/tv-4f9598ab5f91dca4/video.m3u8
+#EXTINF:-1 group-title="📺 Эфирные", Россия 1 HD
+https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia1-hd/1080p.m3u8
+#EXTINF:-1 group-title="📺 Эфирные",Россия 1 HD
+http://dmitry-tv.ddns.net/hls/smotrim/T2/CH_RUSSIA1HD.m3u8
+#EXTINF:-1 group-title="📺 Эфирные",НТВ
+https://flussonic.mkpnet.ru/tv-1bc5d712ea5ace74/video.m3u8
+#EXTINF:-1 tvg-id="tvcentr" channelId="13",ТВЦ 
+#EXTGRP:📺 Эфирные
+http://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8
+#EXTINF:-1 group-title="📺 Эфирные",ТВ-3
+https://flussonic.mkpnet.ru/tv-b9ddf7deb3d25757/video.m3u8
+#EXTINF:-1 group-title="📺 Эфирные",Рен-ТВ
+https://flussonic.mkpnet.ru/tv-44dfec2799c5738e/video.m3u8
+#EXTINF:-1 group-title="📺 Эфирные",Ю
+https://flussonic.mkpnet.ru/tv-3b21847ece4b1c19/video.m3u8
+#EXTINF:-1 group-title="📺 Эфирные",Че!
+https://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/video.m3u8
+#EXTINF:-1 group-title="📺 Эфирные",Домашний
+https://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8
+#EXTINF:-1 group-title="📺 Эфирные",Пятнитца!
+https://flussonic.mkpnet.ru/tv-7d5e5db805057e8f/video.m3u8
+#EXTINF:-1 group-title="📺 Эфирные",СТС
+https://flussonic.mkpnet.ru/tv-9cb92ea0862cd7b0/video.m3u8
+#EXTINF:-1 group-title="📺 Эфирные",НТВ ХИТ
+http://127.0.0.1:6878/ace/getstream?id=f9cad853d220c9d7c3ec88ad65681a611b8ec280&.mp4
+#EXTINF:-1 group-title="📺 Эфирные",НТВ Стиль
+http://127.0.0.1:6878/ace/getstream?id=c5298eca698d4b1bb7c6d50f0dffc44f3bc930d6&.mp4
+#EXTINF:-1 group-title="📺 Эфирные",НТВ Сериал
+http://127.0.0.1:6878/ace/getstream?id=4419e27b1f86679b2741e2f0d096922b05c00993&.mp4
+#EXTINF:-1 group-title="📺 Эфирные",ТНТ HD
+http://127.0.0.1:6878/ace/getstream?id=caa3dad746d80a887e8a259f1c7c2eead749094b&.mp4
+#EXTINF:-1 group-title="📺 Эфирные",Суббота
+http://127.0.0.1:6878/ace/getstream?id=14002498165f0a7aaaea284ebb9965f078eb0f69&.mp4
+#EXTINF:-1 tvg-id="zvezda" group-title="📺 Эфирные",Звезда
+http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
+https://bkm.beetv.kz/btv/live/hls/000002472.m3u8
+#EXTINF:-1 tvg-id="yu" tvg-logo="http://www.oreol.tv/img/027_u.jpg" group-title="📺 Эфирные",Ю
+https://strm.yandex.ru/kal/utv/utv0.m3u8
+#EXTINF:-1 group-title="📺 Эфирные",ТНТ 4
+https://flussonic.mkpnet.ru/tv-5f6d3cfda1af8989/video.m3u8
+#EXTINF:-1 tvg-id="mir" group-title="📺 Эфирные",Мир HD
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+#EXTINF:-1 group-title="📺 Эфирные",ТВ3
+http://127.0.0.1:6878/ace/getstream?id=3b878b202b26e2b15bf7304e21a7d5283ebf236b&.mp4
+#EXTINF:-1 group-title="📺 Эфирные",ТНТ4
+http://127.0.0.1:6878/ace/getstream?id=da27959a3e9ee97647df5aadd056021099e2d845&.mp4
+#EXTINF:-1 group-title="📺 Эфирные",СТС Love
+http://127.0.0.1:6878/ace/getstream?id=d586953ebbdb28493eecd8d8e8527557a231201d&.mp4
+#EXTINF:-1 group-title="📺 Эфирные",СТС Kids HD
+http://127.0.0.1:6878/ace/getstream?id=c0d8e40d726705eaa3c8e714e38babffd2dd18cb&.mp4
+#EXTINF:-1 group-title="📺 Эфирные",СТС HD
+http://127.0.0.1:6878/ace/getstream?id=5e06a45d6939341fb7427189245380086c1d63c7&.mp4
+#EXTINF:-1 group-title="📺 Эфирные",КВН ТВ
+http://31.148.48.15:80/KVN_TV/index.m3u8?token=test
+#EXTINF:-1 group-title="📺 Эфирные",Твоё ТВ
+http://84.38.180.145:8080/tvoetv/index.m3u8
+#EXTINF:-1 group-title="📺 Эфирные",Дождь
+http://127.0.0.1:6878/ace/getstream?id=4b91bbf01a5574583e7e4af5b258de3e454d83e4&.mp4
+#EXTINF:-1 group-title="📺 Эфирные",РБК
+http://92.50.128.180/utv/1358/index.m3u8
+#EXTINF:-1 group-title="📺 Эфирные",Мир 24
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+#EXTINF:-1 catchup="append" tvg-logo="https://getsiptv.ru/img/ch_icons/rossiya_24.png" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="📺 Эфирные",Россия 24
+#EXTVLCOPT:http-user-agent=WINK/1.31.1 (AndroidTV/9) HlsWinkPlayer
+http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24/variant.m3u8
+#EXTINF:-1 group-title="📺 Эфирные",Союз
+http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://profi-rus.narod.ru/iptv/logo/2s.png" tvg-name="Спас ТВ" group-title="📺 Эфирные",Спас
+http://spas.mediacdn.ru/cdn/spas/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="http://profi-rus.narod.ru/iptv/logo/3r.png" tvg-name="Радость_Моя" group-title="📺 Эфирные",Радость Моя
+http://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
 
 #EXTINF:0 tvg-rec="7",Матч! HD
 #EXTGRP:⚽ Спортивные
@@ -438,101 +511,6 @@ http://127.0.0.1:6878/ace/getstream?id=21f0299cce733ec3a481135553de468440b3630f&
 http://127.0.0.1:6878/ace/getstream?id=00d0649880b17050d8a9ed559fc824f98fd578be&.mp4
 #EXTINF:-1 group-title="📽️ Фильмовые",Bollywood HD
 http://127.0.0.1:6878/ace/getstream?id=ac8cbc3f2dc210bb0a3e80a7e9eb65afb3ae40f0&.mp4
-
-#EXTINF:0 tvg-rec="0",Первый канал UHD
-#EXTGRP:📺 Эфирные
-http://25b1e908.akadatel.com/iptv/2C5SYDAMZTLNLK/19241/index.m3u8
-#EXTINF:0 tvg-rec="0",Россия 1 UHD
-#EXTGRP:📺 Эфирные
-http://25b1e908.akadatel.com/iptv/2C5SYDAMZTLNLK/19242/index.m3u8
-#EXTINF:0 tvg-rec="0",НТВ UHD
-#EXTGRP:📺 Эфирные
-http://25b1e908.akadatel.com/iptv/2C5SYDAMZTLNLK/19405/index.m3u8
-#EXTINF:0 tvg-rec="7",НТВ Хит
-#EXTGRP:📺 Эфирные
-http://25b1e908.akadatel.com/iptv/2C5SYDAMZTLNLK/741/index.m3u8
-#EXTINF:0 tvg-rec="7",НТВ Сериал
-#EXTGRP:📺 Эфирные
-http://25b1e908.akadatel.com/iptv/2C5SYDAMZTLNLK/744/index.m3u8
-#EXTINF:0 tvg-rec="0",ТНТ UHD
-#EXTGRP:📺 Эфирные
-http://25b1e908.akadatel.com/iptv/2C5SYDAMZTLNLK/19238/index.m3u8
-#EXTINF:0 tvg-rec="0",РЕН ТВ UHD
-#EXTGRP:📺 Эфирные
-http://25b1e908.akadatel.com/iptv/2C5SYDAMZTLNLK/19404/index.m3u8
-#EXTINF:-1 group-title="📺 Эфирные",Первый канал HD
-https://flussonic.mkpnet.ru/tv-4f9598ab5f91dca4/video.m3u8
-#EXTINF:-1 group-title="📺 Эфирные", Россия 1 HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia1-hd/1080p.m3u8
-#EXTINF:-1 group-title="📺 Эфирные",Россия 1 HD
-http://dmitry-tv.ddns.net/hls/smotrim/T2/CH_RUSSIA1HD.m3u8
-#EXTINF:-1 group-title="📺 Эфирные",НТВ
-https://flussonic.mkpnet.ru/tv-1bc5d712ea5ace74/video.m3u8
-#EXTINF:-1 tvg-id="tvcentr" channelId="13",ТВЦ 
-#EXTGRP:📺 Эфирные
-http://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8
-#EXTINF:-1 group-title="📺 Эфирные",ТВ-3
-https://flussonic.mkpnet.ru/tv-b9ddf7deb3d25757/video.m3u8
-#EXTINF:-1 group-title="📺 Эфирные",Рен-ТВ
-https://flussonic.mkpnet.ru/tv-44dfec2799c5738e/video.m3u8
-#EXTINF:-1 group-title="📺 Эфирные",Ю
-https://flussonic.mkpnet.ru/tv-3b21847ece4b1c19/video.m3u8
-#EXTINF:-1 group-title="📺 Эфирные",Че!
-https://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/video.m3u8
-#EXTINF:-1 group-title="📺 Эфирные",Домашний
-https://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8
-#EXTINF:-1 group-title="📺 Эфирные",Пятнитца!
-https://flussonic.mkpnet.ru/tv-7d5e5db805057e8f/video.m3u8
-#EXTINF:-1 group-title="📺 Эфирные",СТС
-https://flussonic.mkpnet.ru/tv-9cb92ea0862cd7b0/video.m3u8
-#EXTINF:-1 group-title="📺 Эфирные",НТВ ХИТ
-http://127.0.0.1:6878/ace/getstream?id=f9cad853d220c9d7c3ec88ad65681a611b8ec280&.mp4
-#EXTINF:-1 group-title="📺 Эфирные",НТВ Стиль
-http://127.0.0.1:6878/ace/getstream?id=c5298eca698d4b1bb7c6d50f0dffc44f3bc930d6&.mp4
-#EXTINF:-1 group-title="📺 Эфирные",НТВ Сериал
-http://127.0.0.1:6878/ace/getstream?id=4419e27b1f86679b2741e2f0d096922b05c00993&.mp4
-#EXTINF:-1 group-title="📺 Эфирные",ТНТ HD
-http://127.0.0.1:6878/ace/getstream?id=caa3dad746d80a887e8a259f1c7c2eead749094b&.mp4
-#EXTINF:-1 group-title="📺 Эфирные",Суббота
-http://127.0.0.1:6878/ace/getstream?id=14002498165f0a7aaaea284ebb9965f078eb0f69&.mp4
-#EXTINF:-1 tvg-id="zvezda" group-title="📺 Эфирные",Звезда
-http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
-https://bkm.beetv.kz/btv/live/hls/000002472.m3u8
-#EXTINF:-1 tvg-id="yu" tvg-logo="http://www.oreol.tv/img/027_u.jpg" group-title="📺 Эфирные",Ю
-https://strm.yandex.ru/kal/utv/utv0.m3u8
-#EXTINF:-1 group-title="📺 Эфирные",ТНТ 4
-https://flussonic.mkpnet.ru/tv-5f6d3cfda1af8989/video.m3u8
-#EXTINF:-1 tvg-id="mir" group-title="📺 Эфирные",Мир HD
-http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
-#EXTINF:-1 group-title="📺 Эфирные",ТВ3
-http://127.0.0.1:6878/ace/getstream?id=3b878b202b26e2b15bf7304e21a7d5283ebf236b&.mp4
-#EXTINF:-1 group-title="📺 Эфирные",ТНТ4
-http://127.0.0.1:6878/ace/getstream?id=da27959a3e9ee97647df5aadd056021099e2d845&.mp4
-#EXTINF:-1 group-title="📺 Эфирные",СТС Love
-http://127.0.0.1:6878/ace/getstream?id=d586953ebbdb28493eecd8d8e8527557a231201d&.mp4
-#EXTINF:-1 group-title="📺 Эфирные",СТС Kids HD
-http://127.0.0.1:6878/ace/getstream?id=c0d8e40d726705eaa3c8e714e38babffd2dd18cb&.mp4
-#EXTINF:-1 group-title="📺 Эфирные",СТС HD
-http://127.0.0.1:6878/ace/getstream?id=5e06a45d6939341fb7427189245380086c1d63c7&.mp4
-#EXTINF:-1 group-title="📺 Эфирные",КВН ТВ
-http://31.148.48.15:80/KVN_TV/index.m3u8?token=test
-#EXTINF:-1 group-title="📺 Эфирные",Твоё ТВ
-http://84.38.180.145:8080/tvoetv/index.m3u8
-#EXTINF:-1 group-title="📺 Эфирные",Дождь
-http://127.0.0.1:6878/ace/getstream?id=4b91bbf01a5574583e7e4af5b258de3e454d83e4&.mp4
-#EXTINF:-1 group-title="📺 Эфирные",РБК
-http://92.50.128.180/utv/1358/index.m3u8
-#EXTINF:-1 group-title="📺 Эфирные",Мир 24
-http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
-#EXTINF:-1 catchup="append" tvg-logo="https://getsiptv.ru/img/ch_icons/rossiya_24.png" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="📺 Эфирные",Россия 24
-#EXTVLCOPT:http-user-agent=WINK/1.31.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24/variant.m3u8
-#EXTINF:-1 group-title="📺 Эфирные",Союз
-http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
-#EXTINF:-1 tvg-logo="http://profi-rus.narod.ru/iptv/logo/2s.png" tvg-name="Спас ТВ" group-title="📺 Эфирные",Спас
-http://spas.mediacdn.ru/cdn/spas/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="http://profi-rus.narod.ru/iptv/logo/3r.png" tvg-name="Радость_Моя" group-title="📺 Эфирные",Радость Моя
-http://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
 
 #EXTINF:-1 group-title="🎵 Музыкальные",МузТВ
 https://livetv.mylifeisgood.net.ru/channels/muztvhd.m3u8
